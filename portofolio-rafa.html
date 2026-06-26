@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rafa Fauzian Abinaya Susilo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --bg: #0c0f14;
+      --bg2: #131720;
+      --accent: #5b8fd4;
+      --accent2: #89b4f0;
+      --text1: #e8eef8;
+      --text2: #7a8499;
+      --text3: #3d4454;
+      --border: rgba(255,255,255,0.07);
+      --border-acc: rgba(89,143,212,0.25);
+    }
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--text1); font-family: 'Lora', serif; font-size: 15px; line-height: 1.75; }
+    .sans { font-family: 'Inter', sans-serif; }
+
+    .site { max-width: 860px; margin: 0 auto; padding: 0 2rem; }
+
+    /* Nav */
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 0; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: var(--bg); z-index: 100; }
+    .nav-logo { font-family: 'Inter', sans-serif; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent2); }
+    .nav-links { display: flex; gap: 2rem; font-family: 'Inter', sans-serif; font-size: 13px; }
+    .nav-links a { color: var(--text2); text-decoration: none; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--text1); }
+
+    /* Hero */
+    .hero { padding: 6rem 0 4.5rem; }
+    .hero-eyebrow { font-family: 'Inter', sans-serif; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); margin-bottom: 1.5rem; }
+    .hero h1 { font-size: 46px; font-weight: 400; line-height: 1.15; letter-spacing: -1px; margin-bottom: 1.25rem; }
+    .hero h1 em { font-style: italic; color: var(--accent2); }
+    .hero-tagline { font-size: 15px; color: var(--text2); font-style: italic; margin-bottom: 1.5rem; border-left: 2px solid var(--accent); padding-left: 1rem; }
+    .hero-bio { font-size: 15px; color: var(--text2); max-width: 580px; line-height: 1.8; }
+    .hero-contact { display: flex; gap: 12px; margin-top: 2.5rem; flex-wrap: wrap; }
+    .contact-chip { font-family: 'Inter', sans-serif; font-size: 13px; color: var(--text2); border: 0.5px solid var(--border); padding: 6px 14px; border-radius: 100px; }
+    .contact-chip a { color: var(--accent2); text-decoration: none; }
+
+    /* Sections */
+    section { padding: 4rem 0; border-top: 1px solid var(--border); }
+    .sec-label { font-family: 'Inter', sans-serif; font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--accent); margin-bottom: 2rem; }
+
+    /* Skills */
+    .skill-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+    .skill-item { background: var(--bg); padding: 1.25rem 1.5rem; }
+    .skill-name { font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 500; color: var(--text1); margin-bottom: 4px; }
+    .skill-note { font-size: 13px; color: var(--text3); font-style: italic; }
+
+    /* Projects */
+    .project-list { display: flex; flex-direction: column; gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+    .project-item { background: var(--bg); padding: 1.75rem; transition: background 0.2s; }
+    .project-item:hover { background: var(--bg2); }
+    .project-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; }
+    .project-name { font-size: 18px; font-weight: 400; letter-spacing: -0.3px; }
+    .project-tech { font-family: 'Inter', sans-serif; font-size: 12px; color: var(--accent); background: rgba(89,143,212,0.1); border: 0.5px solid var(--border-acc); border-radius: 100px; padding: 3px 12px; }
+    .project-desc { font-size: 14px; color: var(--text2); line-height: 1.7; }
+
+    /* Kompetisi */
+    .kompetisi-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .kompetisi-tag { font-family: 'Inter', sans-serif; font-size: 13px; color: var(--text2); border: 0.5px solid var(--border); padding: 6px 16px; border-radius: 100px; }
+
+    /* Closing */
+    .closing { padding: 4rem 0 5rem; border-top: 1px solid var(--border); text-align: center; }
+    .closing p { color: var(--text2); font-style: italic; max-width: 500px; margin: 0 auto 2rem; font-size: 16px; line-height: 1.8; }
+    .closing-email { font-family: 'Inter', sans-serif; font-size: 14px; color: var(--accent2); border: 0.5px solid var(--border-acc); padding: 10px 24px; border-radius: 100px; display: inline-block; text-decoration: none; }
+    .closing-email:hover { background: rgba(89,143,212,0.08); }
+
+    footer { padding: 1.5rem 0; text-align: center; font-family: 'Inter', sans-serif; font-size: 12px; color: var(--text3); border-top: 1px solid var(--border); }
+
+    /* Scroll animation */
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+
+<div class="site">
+  <nav>
+    <div class="nav-logo sans">Rafa F. A. Susilo</div>
+    <div class="nav-links">
+      <a href="#proyek">Proyek</a>
+      <a href="#skill">Skill</a>
+      <a href="#kontak">Kontak</a>
+    </div>
+  </nav>
+
+  <div class="hero reveal">
+    <div class="hero-eyebrow">Pelajar · Penulis · Builder</div>
+    <h1>Aku memulai<br>karyaku dari <em>ide.</em></h1>
+    <div class="hero-tagline">
+      "Kesia-siaan adalah hal sia-sia yang menyia-nyiakan."
+    </div>
+    <p class="hero-bio">
+      Siswa SMA dengan minat yang tidak biasa — dari baris kode Python hingga halaman cerita, dari panggung lomba hingga lensa kamera. Saya percaya setiap hal yang dipelajari, sekecil apapun, punya tempat di puzzle yang lebih besar.
+    </p>
+    <div class="hero-contact">
+      <div class="contact-chip sans">rafroma4545@gmail.com</div>
+      <div class="contact-chip sans">Kelas XI · SMAN 1 Lunang</div>
+      <div class="contact-chip sans">Anggota OSIS HUMAS 2025/2026</div>
+      <div class="contact-chip sans">Tujuan: <a href="#">Psikologi</a></div>
+    </div>
+  </div>
+
+  <section id="proyek">
+    <div class="sec-label reveal">Proyek</div>
+    <div class="project-list reveal">
+      <div class="project-item">
+        <div class="project-header">
+          <div class="project-name">Kei-Centric</div>
+          <div class="project-tech sans">Python</div>
+        </div>
+        <p class="project-desc">Robot sederhana yang dapat berinteraksi melalui gerakan. Ini adalah proyek jangka panjang — visinya adalah mengembangkannya menjadi AI independen. Masih dalam proses, dan itu justru bagian yang menarik.</p>
+      </div>
+      <div class="project-item">
+        <div class="project-header">
+          <div class="project-name">Menulis Buku</div>
+          <div class="project-tech sans">Google Docs</div>
+        </div>
+        <p class="project-desc">Sebuah cerita yang sedang ditulis dengan rencana untuk dibukukan. Karya yang tidak mengejar selesai, tapi mengejar baik — karena kata-kata yang tepat butuh waktu.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skill">
+    <div class="sec-label reveal">Skill & minat</div>
+    <div class="skill-grid reveal">
+      <div class="skill-item">
+        <div class="skill-name">Python</div>
+        <div class="skill-note">Masih belajar, tapi sudah bikin robot</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name">Kepenulisan</div>
+        <div class="skill-note">Cerpen, esai, cerita panjang</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name">Fotografi</div>
+        <div class="skill-note">Eksplorasi dasar</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name">Public Speaking</div>
+        <div class="skill-note">Lomba khutbah & presentasi</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name">Mengedit</div>
+        <div class="skill-note">Teks & konten</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name">Catur</div>
+        <div class="skill-note">Berpikir beberapa langkah ke depan</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-label reveal">Kompetisi yang pernah diikuti</div>
+    <div class="kompetisi-list reveal">
+      <div class="kompetisi-tag">Lomba Khutbah</div>
+      <div class="kompetisi-tag">Lomba Cerpen</div>
+      <div class="kompetisi-tag">Tebak Pahlawan</div>
+      <div class="kompetisi-tag">Catur</div>
+    </div>
+  </section>
+
+  <div class="closing reveal" id="kontak">
+    <p>"Setiap tantangan merupakan kesempatan untuk belajar, berkembang, dan meningkatkan kemampuan diri."</p>
+    <a class="closing-email" href="mailto:rafroma4545@gmail.com">rafroma4545@gmail.com</a>
+  </div>
+
+  <footer>
+    © 2025 Rafa Fauzian Abinaya Susilo · SMAN 1 Lunang
+  </footer>
+</div>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
